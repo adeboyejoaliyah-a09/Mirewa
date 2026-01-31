@@ -3,7 +3,7 @@ Multi-Vendor Ecommerce Platform
 
 
 # Introduction
-Jazila Bazar is a modern multi-vendor ecommerce platform built with cutting-edge technologies. It provides a seamless shopping experience for users and empowers vendors to showcase and sell their products effortlessly. This project is developed using Next.js 13, NestJS, React Query, Mongoose, TypeScript, Tailwind CSS, and Shadcn.
+Mirewa Accessories is an e-commerce website built with React, Typescript about a Jewelry shop. with the aim of connecting various users.
 
 ## Overview
 - Official website: [Jazila-bazar](https://jazila-bazar.vercel.app/)
@@ -72,6 +72,7 @@ NEXT_PUBLIC_ADMIN_URL=http://localhost:4000
 
  </p>
 </details>
+
 
 
 
